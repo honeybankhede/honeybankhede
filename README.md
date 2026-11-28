@@ -16,7 +16,6 @@ I believe in continuous learning, practical implementation, and using technology
 - 🐍 Exploring Python and software development.
 - 📱 Interested in Android App Development and Flutter.
 - 🧠 Passionate about problem-solving and innovative ideas.
-- 🤝 Open to collaborations, internships, and learning opportunities.
 - 🎯 Goal: To become a skilled software engineer and build impactful technology.
 
 ---
