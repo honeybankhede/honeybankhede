@@ -57,8 +57,8 @@ I believe in continuous learning, practical implementation, and using technology
 
 - Data Structures & Algorithms in C++
 - Object-Oriented Programming
-- App Development with Flutter
-- Software Development Fundamentals
+- App Development with Flutter and app development.
+- 
 
 ---
 
