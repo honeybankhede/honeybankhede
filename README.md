@@ -75,7 +75,7 @@ I'm always excited to connect with developers, students, mentors, and tech enthu
 
 "Dream big, keep learning, build consistently, and turn ideas into reality."
 
-⭐ Thanks for visiting my profile! Let's learn, build, and grow together.
+
 
 
 
