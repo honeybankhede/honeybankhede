@@ -5,8 +5,6 @@
 
 Welcome to my GitHub profile! I'm a passionate Computer Science Engineering student who loves learning new technologies, solving problems, and building innovative solutions.
 
-I believe in continuous learning, practical implementation, and using technology to make a positive impact.
-
 ---
 
 ### 🚀 About Me
