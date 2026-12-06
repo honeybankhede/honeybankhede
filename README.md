@@ -69,10 +69,6 @@ I'm always excited to connect with developers, students, mentors, and tech enthu
 
 ---
 
-### ✨ My Philosophy
-
-"Dream big, keep learning, build consistently, and turn ideas into reality."
-
 
 
 
