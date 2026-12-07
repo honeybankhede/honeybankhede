@@ -1,7 +1,7 @@
 
 # Hi there, I'm Honey Bankhede! 👋
 
-### 💻 Computer Science Engineering Student | Aspiring Software Developer | Tech Enthusiast
+### 💻 Computer Science Engineering Student | Aspiring Software Developer | 
 
 Welcome to my GitHub profile! I'm a passionate Computer Science Engineering student who loves learning new technologies, solving problems, and building innovative solutions.
 
